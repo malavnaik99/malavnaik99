@@ -33,6 +33,7 @@ With a strong foundation in data-driven problem solving and a keen eye for visua
 ## Get in Touch  
 📧 **Email**: malavnaikie@gmail.com  
 💼 **LinkedIn**: [linkedin.com/in/malav-naik](https://www.linkedin.com/in/malav-naik)  
+▶️ **YouTube**: [youtube.com/@Malavnaik99](https://www.youtube.com/@Malavnaik99)  
 🌐 **Website**: [malavnaik.com](https://malavnaik.com)  
 🤗 **Hugging Face**: [huggingface.co/Malavnaik](https://huggingface.co/Malavnaik) · **Kaggle**: [kaggle.com/malavnaik](https://www.kaggle.com/malavnaik)  
 ✍️ **Writing**: [DEV](https://dev.to/malavnaik_0381711024683d4) · [Medium](https://medium.com/@malavnaik206)  
