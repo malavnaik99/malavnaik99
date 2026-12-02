@@ -31,7 +31,7 @@ With a strong foundation in data-driven problem solving and a keen eye for visua
 - **[Employment Permits 2025 dashboard](https://malavnaik.com/projects/permits-2025/)** – which Irish sectors and employers sponsor work permits, and when.
 
 ## Get in Touch  
-📧 **Email**: malavnaikie@gmail.com  
+📧 **Email**: [malav@malavnaik.com](mailto:malav@malavnaik.com)  
 💼 **LinkedIn**: [linkedin.com/in/malav-naik](https://www.linkedin.com/in/malav-naik)  
 ▶️ **YouTube**: [youtube.com/@Malavnaik99](https://www.youtube.com/@Malavnaik99)  
 🌐 **Website**: [malavnaik.com](https://malavnaik.com)  
